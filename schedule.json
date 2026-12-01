@@ -50,6 +50,38 @@
       "caption": "La faille de San Andréas expliquée en 40 secondes 🌎\n\n📏 Environ 1 300 km de long\n↔️ Plaque Pacifique contre plaque nord-américaine\n💅 2 à 3,5 cm par an : la vitesse de tes ongles\n💥 Elles se bloquent, accumulent de l'énergie… puis lâchent d'un coup\n🏚️ San Francisco, 1906 : magnitude 7,8\n🔮 Dans environ 20 millions d'années, LA sera à côté de SF\n\nAbonne-toi pour la Californie expliquée chaque jour 🌴\n🤖 Voix et animations créées avec l'IA\n#californie #sanandreas #seisme #science #sanfrancisco #losangeles",
       "status": "approved",
       "trial": false
+    },
+    {
+      "id": "007-unites-us",
+      "time": "2026-12-04T07:00:00+01:00",
+      "video": "videos/2026-12-04-unites-us.mp4",
+      "caption": "°F, miles, livres, pieds : le mini-guide des unités américaines 🇺🇸📏\n\n🌡️ °F → °C : enlève 30, divise par 2 (70 °F ≈ 20 °C)\n🛣️ 1 mile = 1,6 km\n⚖️ 1 livre ≈ 450 g\n📏 6 pieds = 1,83 m\n\nRetiens juste : moins 30, divisé par 2 😉\n\nAbonne-toi pour la Californie expliquée chaque jour 🌴\n🤖 Voix et animations créées avec l'IA\n#usa #californie #sandiego #etudieraletranger #astuces",
+      "status": "pending",
+      "trial": true
+    },
+    {
+      "id": "008-pieces-americaines",
+      "time": "2026-12-04T11:00:00+01:00",
+      "video": "videos/2026-12-04-pieces-americaines.mp4",
+      "caption": "Penny, nickel, dime, quarter : les pièces américaines expliquées 🪙\n\n1¢ penny · 5¢ nickel · 10¢ dime (la plus petite !) · 25¢ quarter\n🧺 Le quarter : la pièce des laveries et des parcmètres\n🚫 Plus de nouveaux pennies depuis fin 2025 (il coûtait près de 4 cents à produire)\n💵 En liquide, certains magasins arrondissent aux 5 cents près\n\nAbonne-toi pour la Californie expliquée chaque jour 🌴\n🤖 Voix et animations créées avec l'IA\n#usa #californie #dollar #voyageusa #sandiego",
+      "status": "pending",
+      "trial": true
+    },
+    {
+      "id": "009-travailler-visa-f1",
+      "time": "2026-12-04T14:00:00+01:00",
+      "video": "videos/2026-12-04-travailler-visa-f1.mp4",
+      "caption": "Tu peux travailler aux USA pendant tes études ? 💼🇺🇸\n\n❌ ESTA : aucun travail, même payé en liquide\n🎓 Visa F-1 : job sur le campus, 20 h/semaine max pendant les cours, plein temps pendant les vacances\n📄 Hors campus : autorisation officielle obligatoire\n🗣️ École de langue : stage pratique interdit, même non payé\n⚠️ Travailler sans autorisation = risquer ton visa\n\nℹ️ Infos générales : vérifie toujours avec ton école.\n\nAbonne-toi pour la Californie expliquée chaque jour 🌴\n🤖 Voix et animations créées avec l'IA\n#visaetudiant #etudieraletranger #usa #sejourlinguistique #californie",
+      "status": "pending",
+      "trial": true
+    },
+    {
+      "id": "010-eau-froide-san-diego",
+      "time": "2026-12-04T18:00:00+01:00",
+      "video": "videos/2026-12-04-eau-froide-san-diego.mp4",
+      "caption": "Pourquoi l'eau est si froide à San Diego ? 🥶🌊\n\n🌡️ Environ 15 °C en hiver, 20 °C en été\n⬇️ Le courant de Californie descend du nord, depuis l'Alaska\n💨 Le vent + la rotation de la Terre poussent l'eau de surface vers le large\n⬆️ L'eau froide des profondeurs remonte vers la côte (upwelling)\n🦭 Bonus : plein de nutriments, donc phoques, dauphins et poissons\n\nConclusion : prends ta combinaison 🏄\n\nAbonne-toi pour la Californie expliquée chaque jour 🌴\n🤖 Voix et animations créées avec l'IA\n#sandiego #californie #ocean #science #surf",
+      "status": "pending",
+      "trial": false
     }
   ],
   "rules": {
